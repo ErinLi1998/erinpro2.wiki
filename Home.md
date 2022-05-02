@@ -1,2 +1,7 @@
 Welcome to the erinpro2 wiki!
-this is main page
+
+this project is about memory mangement 
+
+there are four scenarios
+1 finished 
+2-4 not yet
