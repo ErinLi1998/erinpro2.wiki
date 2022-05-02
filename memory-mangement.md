@@ -1,0 +1,1 @@
+this is memory mangement
